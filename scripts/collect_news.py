@@ -58,7 +58,7 @@ def article(a,url,title,date):
     title=clean(DATE.sub('',title)).strip(' ｜|・-')
     if len(title)<6 or len(title)>180 or BORING.fullmatch(title) or not date:return None
     url=urllib.parse.urldefrag(url)[0]
-    return {'id':'auto-'+hashlib.sha256((a['id']+url+title).encode()).hexdigest()[:20],'a':a['id'],'type':category(title),'date':date,'start':'','end':'','when':'','title':title,'body':'公式サイトで自動検出した発表です。詳細・開催日程は原文をご確認ください。','url':url,'source':'公式サイト（自動収集）'}
+    return {'id':'auto-'+hashlib.sha256((a['id']+url+title).encode()).hexdigest()[:20],'a':a['id'],'type':category(title),'date':date,'start':'','end':'','when':'','title':title,'body':'公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。','url':url,'source':'公式サイト（自動収集）'}
 def feeds(text,url,a):
     try:root=ET.fromstring(text)
     except ET.ParseError:return []
@@ -109,8 +109,8 @@ def scan(a):
                 h=urllib.parse.urldefrag(urllib.parse.urljoin(u,href))[0]
                 if not same(url,h) or urllib.parse.urlsplit(h).scheme not in ('http','https'):continue
                 # Dated text inside article anchors only; never infer date from current day or listing page.
-                date=day(title)
-                if date and NEWS.search(h+' '+u+' '+title):
+                date=day(title) if DATE.match(title) else ''
+                if date and NEWS.search(h+' '+u):
                     item=article(a,h,title,date)
                     if item:out.append(item)
                 if NEWS.search(title) and len(title)<=30 and h not in seen and not date:candidates.append(h)

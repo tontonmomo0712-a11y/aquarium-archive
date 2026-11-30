@@ -1,0 +1,222 @@
+[
+  {
+    "id": "takeshima",
+    "name": "竹島水族館",
+    "url": "https://www.takesuideepsea.com/"
+  },
+  {
+    "id": "sumida",
+    "name": "すみだ水族館",
+    "url": "https://www.sumida-aquarium.com/news/"
+  },
+  {
+    "id": "kasai",
+    "name": "葛西臨海水族園",
+    "url": "https://www.tokyo-zoo.net/kasai/"
+  },
+  {
+    "id": "enosui",
+    "name": "新江ノ島水族館",
+    "url": "https://www.enosui.com/news.php"
+  },
+  {
+    "id": "numazu",
+    "name": "沼津港深海水族館",
+    "url": "https://www.numazu-deepsea.com/"
+  },
+  {
+    "id": "oarai",
+    "name": "アクアワールド茨城県大洗水族館",
+    "url": "https://www.aquaworld-oarai.com/"
+  },
+  {
+    "id": "jp-1lnzt32",
+    "name": "AOAO SAPPORO",
+    "url": "https://aoao-sapporo.blue/news/"
+  },
+  {
+    "id": "jp-1cmiiwb",
+    "name": "おたる水族館",
+    "url": "https://otaru-aq.jp/choineta/news"
+  },
+  {
+    "id": "jp-1wg71fy",
+    "name": "浅虫水族館",
+    "url": "https://asamushi-aqua.com/news/notice"
+  },
+  {
+    "id": "jp-21a2ki",
+    "name": "仙台うみの杜水族館",
+    "url": "https://www.uminomori.jp/"
+  },
+  {
+    "id": "jp-8bkgyk",
+    "name": "男鹿水族館GAO",
+    "url": "https://www.gao-aqua.jp/news"
+  },
+  {
+    "id": "jp-7ht7f5",
+    "name": "アクアマリンふくしま",
+    "url": "https://www.aquamarine.or.jp/news/2026/"
+  },
+  {
+    "id": "jp-lqr3ah",
+    "name": "横浜・八景島シーパラダイス",
+    "url": "https://www.seaparadise.co.jp/"
+  },
+  {
+    "id": "jp-rbppi5",
+    "name": "相模川ふれあい科学館 アクアリウムさがみはら",
+    "url": "https://sagamigawa-fureai.com/"
+  },
+  {
+    "id": "jp-yms81n",
+    "name": "新潟市水族館 マリンピア日本海",
+    "url": "https://www.marinepia.or.jp/"
+  },
+  {
+    "id": "jp-r7ijch",
+    "name": "上越市立水族博物館 うみがたり",
+    "url": "https://www.umigatari.jp/"
+  },
+  {
+    "id": "jp-1tobedu",
+    "name": "魚津水族館",
+    "url": "https://uozu-aquarium.jp/"
+  },
+  {
+    "id": "jp-1n8vltu",
+    "name": "のとじま水族館",
+    "url": "https://www.notoaqua.jp/news/"
+  },
+  {
+    "id": "jp-18r83q5",
+    "name": "越前松島水族館",
+    "url": "https://echizen-aquarium.com/"
+  },
+  {
+    "id": "jp-kxudew",
+    "name": "山梨県立富士湧水の里水族館（森の中の水族館。）",
+    "url": "https://www.morinonakano-suizokukan.com/"
+  },
+  {
+    "id": "jp-ajoyxe",
+    "name": "世界淡水魚園水族館 アクア・トト ぎふ",
+    "url": "https://aquatotto.com/"
+  },
+  {
+    "id": "jp-zi0xxe",
+    "name": "あわしまマリンパーク",
+    "url": "https://www.marinepark.jp/"
+  },
+  {
+    "id": "jp-a0nhv8",
+    "name": "伊豆・三津シーパラダイス",
+    "url": "https://www.mitosea.com/"
+  },
+  {
+    "id": "jp-1527l15",
+    "name": "下田海中水族館",
+    "url": "https://shimoda-aquarium.com/"
+  },
+  {
+    "id": "jp-1bx43km",
+    "name": "幼魚水族館",
+    "url": "https://yo-sui.com/"
+  },
+  {
+    "id": "jp-13lwtjz",
+    "name": "名古屋港水族館",
+    "url": "https://nagoyaaqua.jp/news/"
+  },
+  {
+    "id": "jp-utgo3i",
+    "name": "南知多ビーチランド",
+    "url": "https://www.beachland.jp/"
+  },
+  {
+    "id": "jp-167ngsu",
+    "name": "鳥羽水族館",
+    "url": "https://aquarium.co.jp/2026/11/"
+  },
+  {
+    "id": "jp-awtrv7",
+    "name": "伊勢シーパラダイス",
+    "url": "https://ise-seaparadise.com/"
+  },
+  {
+    "id": "jp-d32jj0",
+    "name": "京都水族館",
+    "url": "https://www.kyoto-aquarium.com/release/"
+  },
+  {
+    "id": "jp-y0yl87",
+    "name": "海遊館",
+    "url": "https://www.kaiyukan.com/press/"
+  },
+  {
+    "id": "jp-yuob7o",
+    "name": "NIFREL（ニフレル）",
+    "url": "https://www.kaiyukan.com/press/"
+  },
+  {
+    "id": "jp-14er4t4",
+    "name": "ノアドルフィンドーム",
+    "url": "https://www.n-dolphindome.jp/"
+  },
+  {
+    "id": "jp-fd1t8d",
+    "name": "神戸須磨シーワールド",
+    "url": "https://www.kobesuma-seaworld.jp/guide/event/"
+  },
+  {
+    "id": "jp-1bynn8g",
+    "name": "AQUARIUM × ART átoa（アトア）",
+    "url": "https://atoa-kobe.jp/press/"
+  },
+  {
+    "id": "jp-1mh4s3b",
+    "name": "みなとやま水族館",
+    "url": "https://minatoyama.jp/"
+  },
+  {
+    "id": "jp-nn5a68",
+    "name": "じゃのひれドルフィンアーチ",
+    "url": "https://janohire.co.jp/"
+  },
+  {
+    "id": "jp-1rn1ok9",
+    "name": "広島もとまち水族館",
+    "url": "https://aquarium-hiroshima.com/news/"
+  },
+  {
+    "id": "jp-1ylkqzo",
+    "name": "四国水族館",
+    "url": "https://www.shikoku-aquarium.jp/news/"
+  },
+  {
+    "id": "jp-wb3qg1",
+    "name": "新屋島水族館",
+    "url": "https://r.goope.jp/new-yashima-aq/"
+  },
+  {
+    "id": "jp-17s2tdn",
+    "name": "桂浜水族館",
+    "url": "https://katurahama-aq.jp/info/"
+  },
+  {
+    "id": "jp-1h23s6i",
+    "name": "マリンワールド海の中道",
+    "url": "https://marine-world.jp/news/"
+  },
+  {
+    "id": "jp-1qqlinm",
+    "name": "いおワールドかごしま水族館",
+    "url": "https://ioworld.jp/news"
+  },
+  {
+    "id": "jp-1pz6tlq",
+    "name": "沖縄美ら海水族館",
+    "url": "https://churaumi.okinawa/topics/dym%3A2026/"
+  }
+]

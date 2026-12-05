@@ -1,6 +1,58 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "items": [
+    {
+      "id": "auto-9fe2ee4178066f317f58",
+      "a": "kasai",
+      "type": "展示情報",
+      "date": "2026-12-05",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "ニュース 12/3,4「ブラジル沿岸」水槽を一時閉鎖し、展示種の入れ替えをおこないます（12/5更新：展示を再開しました）",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.tokyo-zoo.net/kasai/news/13602/index.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-6c424e57ed34604ba5b0",
+      "a": "jp-8bkgyk",
+      "type": "新着情報",
+      "date": "2026-12-05",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "12月5日(土)・6日(日)ハタハタ教室のお知らせ",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.gao-aqua.jp/news/53470.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-3e31a336271193514119",
+      "a": "kasai",
+      "type": "新着情報",
+      "date": "2026-12-05",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "年末年始の動物園・水族園の開園状況",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.tokyo-zoo.net/kasai/news/14387/index.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-04cf8f88dff414f5c2eb",
+      "a": "kasai",
+      "type": "展示情報",
+      "date": "2026-12-05",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "ニュース 水族園リニューアルにともなう「世界の海」エリアの展示変更など（12/5更新）",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.tokyo-zoo.net/kasai/news/13803/index.html",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-e86edd9bd9f357811f2d",
       "a": "jp-1qqlinm",
@@ -5008,7 +5060,7 @@
     {
       "id": "kasai",
       "status": "checked",
-      "count": 27
+      "count": 28
     },
     {
       "id": "enosui",

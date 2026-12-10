@@ -1,6 +1,84 @@
 {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "items": [
+    {
+      "id": "auto-ff8367791859db704a7f",
+      "a": "jp-1cmiiwb",
+      "type": "生き物ニュース",
+      "date": "2026-12-10",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "「今日も誰かの誕生日！ペンギン名刺を集めよう！」12月の販売情報",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://otaru-aq.jp/choineta/news/news-37357",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-bd54d47016d6ee9ac923",
+      "a": "jp-1cmiiwb",
+      "type": "新着情報",
+      "date": "2026-12-10",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "よくわかっていない",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://otaru-aq.jp/choineta/birds/post-37439",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-9f06508de669a31038d5",
+      "a": "jp-8bkgyk",
+      "type": "新着情報",
+      "date": "2026-12-10",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "12月12日(土)男鹿警察署 年末の交通安全運動の実施について",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.gao-aqua.jp/news/53554.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-421824fcce0e220143dd",
+      "a": "jp-1cmiiwb",
+      "type": "新着情報",
+      "date": "2026-12-10",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "2027年 おたる水族館ウィンターガイドについて",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://otaru-aq.jp/choineta/news/news-37386",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-38e2777942195ac1ac0a",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-10",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月１０日（木）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4204/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-1cf5c2bffca3dc9e1e88",
+      "a": "jp-1wg71fy",
+      "type": "新着情報",
+      "date": "2026-12-10",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "ここると記念撮影",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://asamushi-aqua.com/news/notice/9739",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-bd449696afdebdafbd18",
       "a": "kasai",
@@ -12,6 +90,19 @@
       "title": "イベント 12/12 参加者募集 野生動物の保全に向けて──「東京動物園協会野生生物保全基金」報告講演会 先着順で受け付けます（12/9更新：演題内容を一部変更しました）",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://www.tokyo-zoo.net/news/13976/index.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-9ba4eaef9b622b3332ac",
+      "a": "jp-13lwtjz",
+      "type": "研究・保全",
+      "date": "2026-12-09",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "ニュース 国内で飼育されているアデリーペンギンの遺伝的多様性を解析した論文が掲載されました 論文タイトル Preliminary Analysis of Genetic Characteristics of Captive Adélie Penguins in Japan 国内飼育下アデリーペンギ…",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://nagoyaaqua.jp/news/news/31436/",
       "source": "公式サイト（自動収集）"
     },
     {
@@ -5488,12 +5579,12 @@
     {
       "id": "jp-1cmiiwb",
       "status": "checked",
-      "count": 45
+      "count": 46
     },
     {
       "id": "jp-1wg71fy",
       "status": "checked",
-      "count": 6
+      "count": 7
     },
     {
       "id": "jp-21a2ki",

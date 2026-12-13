@@ -1,6 +1,32 @@
 {
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "items": [
+    {
+      "id": "auto-2c370667e9c8b437da2b",
+      "a": "jp-ajoyxe",
+      "type": "新着情報",
+      "date": "2026-12-13",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "アクア・トト絵馬をつくろう！",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://aquatotto.com/info_list/info_list-40921/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-1cda4ae1064329e2c78d",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-13",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月１３日（日）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4211/",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-ecdfdc6ea307cc026b9c",
       "a": "oarai",
@@ -5772,19 +5798,6 @@
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://atoa-kobe.jp/press/archive/2026/1055.html",
       "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-7cfc279106eeb2ecea57",
-      "a": "kasai",
-      "type": "新着情報",
-      "date": "2026-08-14",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "ニュース 水族園の機関誌「SEA LIFE NEWS」2026年8月号を発行しました",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://www.tokyo-zoo.net/kasai/news/12615/index.html",
-      "source": "公式サイト（自動収集）"
     }
   ],
   "sources": [
@@ -5801,7 +5814,7 @@
     {
       "id": "kasai",
       "status": "checked",
-      "count": 29
+      "count": 28
     },
     {
       "id": "enosui",
@@ -5913,8 +5926,9 @@
     },
     {
       "id": "jp-1bx43km",
-      "status": "checked",
-      "count": 0
+      "status": "failed",
+      "count": 0,
+      "reason": "<urlopen error timed out>"
     },
     {
       "id": "jp-13lwtjz",

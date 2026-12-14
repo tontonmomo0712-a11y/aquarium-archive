@@ -1,6 +1,71 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "items": [
+    {
+      "id": "auto-a07d1e19016231fcfc59",
+      "a": "sumida",
+      "type": "イベント",
+      "date": "2026-12-14",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "冬のすみだ水族館で新しいクラゲ体験を 「Let’s KURAGE DIVE!」を開催",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.sumida-aquarium.com/news/s_20261214/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-9401249197847961b5e1",
+      "a": "jp-1qqlinm",
+      "type": "新着情報",
+      "date": "2026-12-14",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "出入口変更のお知らせ",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://ioworld.jp/news/news-34941",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-925963a45d57344db995",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-14",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月１４日（月）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4213/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-3342b4a294dcce4a1691",
+      "a": "jp-utgo3i",
+      "type": "新着情報",
+      "date": "2026-12-14",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "ふれあい福袋2027",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://beachland.jp/event/10848",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-03d10d8cb5af8fb0797b",
+      "a": "jp-yms81n",
+      "type": "新着情報",
+      "date": "2026-12-14",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "申込〆切 いきもの教室「エビの解剖」(土)",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.marinepia.or.jp/event/entry-12446.html",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-2c370667e9c8b437da2b",
       "a": "jp-ajoyxe",
@@ -103,6 +168,19 @@
       "title": "臨時休憩スペース開設のご案内(～)",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://www.aquaworld-oarai.com/2026/12/12/news-68/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-f08364955b8702a8ce24",
+      "a": "jp-1qqlinm",
+      "type": "イベント",
+      "date": "2026-12-11",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "調餌補助（パート）募集",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://ioworld.jp/news/news-34805",
       "source": "公式サイト（自動収集）"
     },
     {
@@ -844,6 +922,19 @@
       "title": "この冬は音楽やフードメニューでより特別な一日に「PMF 青い夜のクラシック –クリスマス–」 すべて",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://aoao-sapporo.blue/all/41691/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-6c6bc7c715cb64bddc2a",
+      "a": "jp-1qqlinm",
+      "type": "営業・重要情報",
+      "date": "2026-12-04",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "臨時休館のお知らせ(12/15・12/22)",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://ioworld.jp/news/news-34617",
       "source": "公式サイト（自動収集）"
     },
     {
@@ -3213,6 +3304,19 @@
       "source": "公式サイト（自動収集）"
     },
     {
+      "id": "auto-d9c89836f68767129d46",
+      "a": "oarai",
+      "type": "新着情報",
+      "date": "2026-11-07",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "高病原性鳥インフルエンザへの対策について(更新)",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.aquaworld-oarai.com/2026/11/07/news-62/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
       "id": "auto-bad29b7ed70824242e78",
       "a": "jp-1h23s6i",
       "type": "営業・重要情報",
@@ -3236,19 +3340,6 @@
       "title": "作品募集！第14回トト漢字コンテスト",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://aquatotto.com/info_list/info_list-40541/",
-      "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-d9c89836f68767129d46",
-      "a": "oarai",
-      "type": "新着情報",
-      "date": "2026-11-06",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "高病原性鳥インフルエンザへの対策について(更新)",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://www.aquaworld-oarai.com/2026/11/07/news-62/",
       "source": "公式サイト（自動収集）"
     },
     {
@@ -5823,13 +5914,14 @@
     },
     {
       "id": "numazu",
-      "status": "checked",
-      "count": 5
+      "status": "failed",
+      "count": 0,
+      "reason": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "id": "oarai",
       "status": "checked",
-      "count": 14
+      "count": 15
     },
     {
       "id": "jp-1lnzt32",
@@ -5876,7 +5968,7 @@
     {
       "id": "jp-yms81n",
       "status": "checked",
-      "count": 25
+      "count": 26
     },
     {
       "id": "jp-r7ijch",
@@ -5938,7 +6030,7 @@
     {
       "id": "jp-utgo3i",
       "status": "checked",
-      "count": 6
+      "count": 7
     },
     {
       "id": "jp-167ngsu",
@@ -5969,7 +6061,7 @@
       "id": "jp-14er4t4",
       "status": "failed",
       "count": 0,
-      "reason": "cross-domain redirect"
+      "reason": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "id": "jp-fd1t8d",

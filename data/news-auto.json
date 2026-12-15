@@ -1,6 +1,58 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "items": [
+    {
+      "id": "auto-f08f7856687c4a4f2c07",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-15",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月１５日（火）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4215/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-7427b035b9322d44aa05",
+      "a": "jp-1cmiiwb",
+      "type": "生き物ニュース",
+      "date": "2026-12-15",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "セイウチ「ウチオ」の死亡について",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://otaru-aq.jp/choineta/news/news-37501",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-3d9a564e5c560423b0ef",
+      "a": "jp-1rn1ok9",
+      "type": "イベント",
+      "date": "2026-12-15",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "イベント 石井竜也氏作品展「OCEAN WING」開催中 石井竜也氏来場決定！ ～「HEARTS VOICE OCEAN」限定魚朱印も販売～",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://aquarium-hiroshima.com/news/archive/2026/84.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-0bbccb4d37976456b0a7",
+      "a": "jp-13lwtjz",
+      "type": "新着情報",
+      "date": "2026-12-15",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "ニュース 有限会社みどり創建様から株式会社あいち銀行様を通じて寄付をいただきました 有限会社みどり創建様から株式会社あいち銀行様の「コンサルプラス地域貢献（寄付・寄贈）コース」を通じて寄付をいただきました。 今回の寄付は、名古屋港水族館の生物の育成等に使用させていただきます。 「コンサルプ…",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://nagoyaaqua.jp/news/news/32170/",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-a07d1e19016231fcfc59",
       "a": "sumida",
@@ -5916,7 +5968,7 @@
       "id": "numazu",
       "status": "failed",
       "count": 0,
-      "reason": "<urlopen error [Errno 113] No route to host>"
+      "reason": "<urlopen error timed out>"
     },
     {
       "id": "oarai",
@@ -6061,7 +6113,7 @@
       "id": "jp-14er4t4",
       "status": "failed",
       "count": 0,
-      "reason": "<urlopen error [Errno 113] No route to host>"
+      "reason": "<urlopen error timed out>"
     },
     {
       "id": "jp-fd1t8d",
@@ -6086,7 +6138,7 @@
     {
       "id": "jp-1rn1ok9",
       "status": "checked",
-      "count": 17
+      "count": 18
     },
     {
       "id": "jp-1ylkqzo",

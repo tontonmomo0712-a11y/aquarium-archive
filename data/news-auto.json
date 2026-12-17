@@ -1,6 +1,19 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "items": [
+    {
+      "id": "auto-cd50f288f8b09875f8c5",
+      "a": "jp-1pz6tlq",
+      "type": "イベント",
+      "date": "2026-12-17",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "イベント情報 「クジラの見える水族館」でザトウクジラ展を開催",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://churaumi.okinawa/topics/1797206290/",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-c4a3facc8b7a3ca39d5a",
       "a": "jp-1cmiiwb",
@@ -6058,32 +6071,6 @@
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://aquarium-hiroshima.com/news/archive/2026/70.html",
       "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-b2b4268b31e678608a90",
-      "a": "kasai",
-      "type": "新着情報",
-      "date": "2026-08-18",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "ニュース 9/15-21「60歳以上の方とお連れの方1名」は入場無料です",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://www.tokyo-zoo.net/kasai/news/12630/index.html",
-      "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-9dabb40b42a33276b0c3",
-      "a": "jp-1bynn8g",
-      "type": "新着情報",
-      "date": "2026-08-18",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "みなとHANABI 2026 ‐神戸を彩る5日間‐ ミールチケット付き アトア4...",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://atoa-kobe.jp/press/archive/2026/1055.html",
-      "source": "公式サイト（自動収集）"
     }
   ],
   "sources": [
@@ -6100,7 +6087,7 @@
     {
       "id": "kasai",
       "status": "checked",
-      "count": 28
+      "count": 27
     },
     {
       "id": "enosui",
@@ -6111,7 +6098,7 @@
       "id": "numazu",
       "status": "failed",
       "count": 0,
-      "reason": "<urlopen error [Errno 113] No route to host>"
+      "reason": "<urlopen error timed out>"
     },
     {
       "id": "oarai",
@@ -6256,7 +6243,7 @@
       "id": "jp-14er4t4",
       "status": "failed",
       "count": 0,
-      "reason": "<urlopen error [Errno 113] No route to host>"
+      "reason": "<urlopen error timed out>"
     },
     {
       "id": "jp-fd1t8d",
@@ -6266,7 +6253,7 @@
     {
       "id": "jp-1bynn8g",
       "status": "checked",
-      "count": 25
+      "count": 24
     },
     {
       "id": "jp-1mh4s3b",
@@ -6312,7 +6299,7 @@
     {
       "id": "jp-1pz6tlq",
       "status": "checked",
-      "count": 37
+      "count": 38
     }
   ]
 }

@@ -1,6 +1,45 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "items": [
+    {
+      "id": "auto-fccc3e14436b5e1093f8",
+      "a": "jp-1527l15",
+      "type": "イベント",
+      "date": "2026-12-17",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "NEW! 期間限定のイベントや展示はこちら",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://shimoda-aquarium.com/2026-event/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-de81899f72a5f427817b",
+      "a": "oarai",
+      "type": "営業・重要情報",
+      "date": "2026-12-17",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "高病原性鳥インフルエンザへの対策およびフンボルトペンギンの展示中止について(更新)",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.aquaworld-oarai.com/2026/12/17/news-69/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-da9c75311ac57d55666c",
+      "a": "jp-nn5a68",
+      "type": "営業・重要情報",
+      "date": "2026-12-17",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "フィッシング 年末年始営業時間についてのお知らせ",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4200/",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-cd50f288f8b09875f8c5",
       "a": "jp-1pz6tlq",
@@ -12,6 +51,45 @@
       "title": "イベント情報 「クジラの見える水族館」でザトウクジラ展を開催",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://churaumi.okinawa/topics/1797206290/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-834346bb277625f5a3ae",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-17",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月１７日（木）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4223/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-757585fe2bb649288592",
+      "a": "oarai",
+      "type": "新着情報",
+      "date": "2026-12-17",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "「新春アクアワールド 2027」12月26日からスタート！",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.aquaworld-oarai.com/2026/12/17/ny2027/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-1ceba6f1301b3dc2cc66",
+      "a": "oarai",
+      "type": "営業・重要情報",
+      "date": "2026-12-17",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "お知らせ 高病原性鳥インフルエンザへの対策およびフンボルトペンギンの展示中止について(更新)",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.aquaworld-oarai.com/2026/12/17/news-69/",
       "source": "公式サイト（自動収集）"
     },
     {
@@ -1921,19 +1999,6 @@
       "end": "",
       "when": "",
       "title": "期間限定のイベントや展示はこちら",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://shimoda-aquarium.com/2026-event/",
-      "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-fccc3e14436b5e1093f8",
-      "a": "jp-1527l15",
-      "type": "イベント",
-      "date": "2026-11-26",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "NEW! 期間限定のイベントや展示はこちら",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://shimoda-aquarium.com/2026-event/",
       "source": "公式サイト（自動収集）"
@@ -6058,19 +6123,6 @@
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://churaumi.okinawa/topics/1786943405/",
       "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-1aaae5d89c3597cd389b",
-      "a": "jp-1rn1ok9",
-      "type": "特別展",
-      "date": "2026-08-19",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "コラボ 広島もとまち水族館 × 沖縄・座間味村 × pokke104 巡回コラボ企画展「クジラの島から」開催！",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://aquarium-hiroshima.com/news/archive/2026/70.html",
-      "source": "公式サイト（自動収集）"
     }
   ],
   "sources": [
@@ -6098,7 +6150,7 @@
       "id": "numazu",
       "status": "failed",
       "count": 0,
-      "reason": "<urlopen error timed out>"
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
     },
     {
       "id": "oarai",
@@ -6243,7 +6295,7 @@
       "id": "jp-14er4t4",
       "status": "failed",
       "count": 0,
-      "reason": "<urlopen error timed out>"
+      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
     },
     {
       "id": "jp-fd1t8d",
@@ -6294,7 +6346,7 @@
     {
       "id": "jp-1qqlinm",
       "status": "checked",
-      "count": 10
+      "count": 9
     },
     {
       "id": "jp-1pz6tlq",

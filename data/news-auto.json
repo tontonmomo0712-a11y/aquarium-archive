@@ -1,6 +1,58 @@
 {
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "items": [
+    {
+      "id": "auto-ecf2866916f844e5024b",
+      "a": "jp-1h23s6i",
+      "type": "イベント",
+      "date": "2026-12-18",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "冬のイベント情報 （12月末～1月）",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://marine-world.jp/pick_up/%e5%86%ac%e3%81%ae%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e6%83%85%e5%a0%b1%e3%80%80%ef%bc%8812%e6%9c%88%ef%bd%9e%ef%bc%89/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-c5f204b5ae6d462713e0",
+      "a": "jp-8bkgyk",
+      "type": "新着情報",
+      "date": "2026-12-18",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "3園館連携ジョイントスタンプラリー当選者の発表について",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.gao-aqua.jp/news/53650.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-85076b87afb6543b7cb9",
+      "a": "jp-fd1t8d",
+      "type": "イベント",
+      "date": "2026-12-18",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "【2027年1月～3月開催分 参加者募集】飼育員と楽しく学ぶ教育プログラム「生きものスマシースクール」",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.kobesuma-seaworld.jp/guide/event/11550/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-0a810e0c1f770900af43",
+      "a": "jp-utgo3i",
+      "type": "新着情報",
+      "date": "2026-12-18",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "ドッグランOPEN！",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://beachland.jp/event/10875",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-fccc3e14436b5e1093f8",
       "a": "jp-1527l15",
@@ -6110,19 +6162,6 @@
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://churaumi.okinawa/topics/1785990653/",
       "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-601fa20f2be3c6009631",
-      "a": "jp-1pz6tlq",
-      "type": "研究・保全",
-      "date": "2026-08-20",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "展示情報 ノコギリザメの繁殖を目指し、メス個体を新たに搬入！",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://churaumi.okinawa/topics/1786943405/",
-      "source": "公式サイト（自動収集）"
     }
   ],
   "sources": [
@@ -6148,9 +6187,8 @@
     },
     {
       "id": "numazu",
-      "status": "failed",
-      "count": 0,
-      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+      "status": "checked",
+      "count": 5
     },
     {
       "id": "oarai",
@@ -6264,7 +6302,7 @@
     {
       "id": "jp-utgo3i",
       "status": "checked",
-      "count": 7
+      "count": 8
     },
     {
       "id": "jp-167ngsu",
@@ -6295,12 +6333,12 @@
       "id": "jp-14er4t4",
       "status": "failed",
       "count": 0,
-      "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+      "reason": "cross-domain redirect"
     },
     {
       "id": "jp-fd1t8d",
       "status": "checked",
-      "count": 24
+      "count": 25
     },
     {
       "id": "jp-1bynn8g",
@@ -6341,7 +6379,7 @@
     {
       "id": "jp-1h23s6i",
       "status": "checked",
-      "count": 23
+      "count": 24
     },
     {
       "id": "jp-1qqlinm",
@@ -6351,7 +6389,7 @@
     {
       "id": "jp-1pz6tlq",
       "status": "checked",
-      "count": 38
+      "count": 36
     }
   ]
 }

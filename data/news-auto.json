@@ -1,6 +1,58 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "items": [
+    {
+      "id": "auto-ee004788d78421b026ca",
+      "a": "jp-utgo3i",
+      "type": "生き物ニュース",
+      "date": "2026-12-19",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "赤ちゃんカワウソ愛称発表会",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://beachland.jp/event/10896",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-a4836107b63869c46a19",
+      "a": "enosui",
+      "type": "新着情報",
+      "date": "2026-12-19",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "Blue escape ～青の世界へ現実逃避～ 12月30日（水）18:00～21:00（17:45～受付開始）",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.enosui.com/evententry.php?eid=02729",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-6f55ca7f8ff363636d2e",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-19",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月１８日（金）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4228/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-144b0792dce7fb932813",
+      "a": "jp-1qqlinm",
+      "type": "営業・重要情報",
+      "date": "2026-12-19",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "臨時休館のお知らせ(12/22)",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://ioworld.jp/news/news-34617",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-ecf2866916f844e5024b",
       "a": "jp-1h23s6i",
@@ -3525,6 +3577,19 @@
       "source": "公式サイト（自動収集）"
     },
     {
+      "id": "auto-2fe843ea12b7962fe3da",
+      "a": "jp-ajoyxe",
+      "type": "展示情報",
+      "date": "2026-11-09",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "国の天然記念物 イタセンパラを展示",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://aquatotto.com/info_list/info_list-40598/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
       "id": "auto-2e16fcb0adbbcd9f40f2",
       "a": "jp-nn5a68",
       "type": "新着情報",
@@ -6149,19 +6214,6 @@
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://www.marinepia.or.jp/news/",
       "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-3e13ee6ed2b21b59417f",
-      "a": "jp-1pz6tlq",
-      "type": "イベント",
-      "date": "2026-08-21",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "施設情報 ラオスとカンボジアの子どもたちへ 沖縄美ら海水族館の遠隔授業を開催",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://churaumi.okinawa/topics/1785990653/",
-      "source": "公式サイト（自動収集）"
     }
   ],
   "sources": [
@@ -6178,7 +6230,7 @@
     {
       "id": "kasai",
       "status": "checked",
-      "count": 27
+      "count": 24
     },
     {
       "id": "enosui",
@@ -6271,7 +6323,7 @@
     {
       "id": "jp-ajoyxe",
       "status": "checked",
-      "count": 12
+      "count": 13
     },
     {
       "id": "jp-zi0xxe",
@@ -6290,9 +6342,8 @@
     },
     {
       "id": "jp-1bx43km",
-      "status": "failed",
-      "count": 0,
-      "reason": "<urlopen error timed out>"
+      "status": "checked",
+      "count": 0
     },
     {
       "id": "jp-13lwtjz",
@@ -6302,7 +6353,7 @@
     {
       "id": "jp-utgo3i",
       "status": "checked",
-      "count": 8
+      "count": 9
     },
     {
       "id": "jp-167ngsu",
@@ -6389,7 +6440,7 @@
     {
       "id": "jp-1pz6tlq",
       "status": "checked",
-      "count": 36
+      "count": 34
     }
   ]
 }

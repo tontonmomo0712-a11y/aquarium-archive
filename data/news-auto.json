@@ -1,6 +1,32 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "items": [
+    {
+      "id": "auto-907c56d4be68ca369fa2",
+      "a": "jp-8bkgyk",
+      "type": "新着情報",
+      "date": "2026-12-20",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "GAO裏側見学～ハタハタver.～",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.gao-aqua.jp/event/53678.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-637d7dbe808a0cb35197",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-20",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月２０日（日）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4231/",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-ee004788d78421b026ca",
       "a": "jp-utgo3i",
@@ -12,6 +38,19 @@
       "title": "赤ちゃんカワウソ愛称発表会",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://beachland.jp/event/10896",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-d6305814ae0bf2c5b9b3",
+      "a": "jp-17s2tdn",
+      "type": "イベント",
+      "date": "2026-12-19",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "干支引継ぎ式2026開催！",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://katurahama-aq.jp/info/news/2026/12/19/6655",
       "source": "公式サイト（自動収集）"
     },
     {
@@ -3213,6 +3252,19 @@
       "source": "公式サイト（自動収集）"
     },
     {
+      "id": "auto-4488bb3296f21dabd540",
+      "a": "jp-yms81n",
+      "type": "新着情報",
+      "date": "2026-11-13",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "【配布終了】2027年オリジナルカレンダープレゼント 11月21日～",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.marinepia.or.jp/event/entry-12444.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
       "id": "auto-3b8c1e624d334ac1cb33",
       "a": "jp-17s2tdn",
       "type": "新着情報",
@@ -6201,19 +6253,6 @@
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://aoao-sapporo.blue/all/40977/",
       "source": "公式サイト（自動収集）"
-    },
-    {
-      "id": "auto-6c5d097b7f40839aa134",
-      "a": "jp-yms81n",
-      "type": "新着情報",
-      "date": "2026-08-22",
-      "start": "",
-      "end": "",
-      "when": "",
-      "title": "お知らせ 学校法人麻布獣医学園麻布大学との包括的連携協定を締結しました",
-      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
-      "url": "https://www.marinepia.or.jp/news/",
-      "source": "公式サイト（自動収集）"
     }
   ],
   "sources": [
@@ -6259,8 +6298,9 @@
     },
     {
       "id": "jp-1wg71fy",
-      "status": "checked",
-      "count": 7
+      "status": "failed",
+      "count": 0,
+      "reason": "<urlopen error timed out>"
     },
     {
       "id": "jp-21a2ki",
@@ -6271,7 +6311,7 @@
     {
       "id": "jp-8bkgyk",
       "status": "checked",
-      "count": 18
+      "count": 19
     },
     {
       "id": "jp-7ht7f5",
@@ -6292,7 +6332,7 @@
     {
       "id": "jp-yms81n",
       "status": "checked",
-      "count": 26
+      "count": 25
     },
     {
       "id": "jp-r7ijch",
@@ -6323,7 +6363,7 @@
     {
       "id": "jp-ajoyxe",
       "status": "checked",
-      "count": 13
+      "count": 12
     },
     {
       "id": "jp-zi0xxe",
@@ -6435,7 +6475,7 @@
     {
       "id": "jp-1qqlinm",
       "status": "checked",
-      "count": 9
+      "count": 8
     },
     {
       "id": "jp-1pz6tlq",

@@ -1,6 +1,58 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "items": [
+    {
+      "id": "auto-120bee08bf5075867074",
+      "a": "enosui",
+      "type": "イベント",
+      "date": "2026-12-25",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "水槽そうじですっきり年越し！ 年末特別お掃除バックヤードツアー 12月28日（月）、12月29日（火） 10:30～ 約 50分",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.enosui.com/evententry.php?eid=02711",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-f48acc1de53c81e972d4",
+      "a": "jp-1rn1ok9",
+      "type": "営業・重要情報",
+      "date": "2026-12-24",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "年末年始の営業時間のお知らせ",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://aquarium-hiroshima.com/news/archive/2026/87.html",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-d7274e17425eec777cd5",
+      "a": "jp-nn5a68",
+      "type": "新着情報",
+      "date": "2026-12-24",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "釣果情報 『釣堀』２０２６年１２月２４日（木）の釣果",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://janohire.co.jp/news/4252/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-c027995daf6746ddb898",
+      "a": "oarai",
+      "type": "イベント",
+      "date": "2026-12-24",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "1月開催の特別プログラムについて",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://www.aquaworld-oarai.com/2026/12/24/specialprogram202701/",
+      "source": "公式サイト（自動収集）"
+    },
     {
       "id": "auto-a56e6023975dae2038f1",
       "a": "jp-1pz6tlq",
@@ -12,6 +64,32 @@
       "title": "施設情報 「年間パスポート更新特典」当選者発表（11月更新分）",
       "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
       "url": "https://churaumi.okinawa/topics/1797041079/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-2cd2b888222b29ba4254",
+      "a": "jp-1lnzt32",
+      "type": "イベント",
+      "date": "2026-12-24",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "雪ミクがAOAO SAPPOROの「特別ナビゲーター」に期間限定就任 「SNOW MIKU×AOAO SAPPORO 2027」を開催",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://aoao-sapporo.blue/all/41779/",
+      "source": "公式サイト（自動収集）"
+    },
+    {
+      "id": "auto-09cbeb5a4e6d5b9e2466",
+      "a": "jp-1lnzt32",
+      "type": "イベント",
+      "date": "2026-12-24",
+      "start": "",
+      "end": "",
+      "when": "",
+      "title": "雪ミクがAOAO SAPPOROの「特別ナビゲーター」に期間限定就任 「SNOW MIKU×AOAO SAPPORO 2027」を開催 すべて",
+      "body": "公式サイトの一覧・フィードで日付付きの情報を検出しました。掲載日・詳細・開催日程は原文をご確認ください。",
+      "url": "https://aoao-sapporo.blue/all/41779/",
       "source": "公式サイト（自動収集）"
     },
     {
@@ -6703,7 +6781,7 @@
     {
       "id": "enosui",
       "status": "checked",
-      "count": 4
+      "count": 6
     },
     {
       "id": "numazu",
@@ -6718,7 +6796,7 @@
     {
       "id": "jp-1lnzt32",
       "status": "checked",
-      "count": 33
+      "count": 34
     },
     {
       "id": "jp-1cmiiwb",
@@ -6727,9 +6805,8 @@
     },
     {
       "id": "jp-1wg71fy",
-      "status": "failed",
-      "count": 0,
-      "reason": "<urlopen error timed out>"
+      "status": "checked",
+      "count": 8
     },
     {
       "id": "jp-21a2ki",
@@ -6792,7 +6869,7 @@
     {
       "id": "jp-ajoyxe",
       "status": "checked",
-      "count": 13
+      "count": 12
     },
     {
       "id": "jp-zi0xxe",
@@ -6817,7 +6894,7 @@
     {
       "id": "jp-13lwtjz",
       "status": "checked",
-      "count": 8
+      "count": 7
     },
     {
       "id": "jp-utgo3i",
